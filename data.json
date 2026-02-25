@@ -1,0 +1,18 @@
+{
+  "tableroNombre": "Panel de Control - Proyecto Kanban",
+  "tareas": [{
+  "id": "123456",
+  "titulo": "Prueba tarea completa",
+  "descripcion": "Esto es una descripción larga",
+  "prioridad": "Bug",
+  "tag": "Hotfix",
+  "estado": "Doing",
+  "fecha_creacion": "25/02/2026",
+  "fecha_inicio": null,
+  "fecha_fin": null,
+  "autor": "jorjolo",
+  "responsable": "equipo"
+}
+   
+  ]
+}

@@ -1,0 +1,69 @@
+<h2 class="mb-4">Mi Tablero Kanban</h2>
+
+<div class="row flex-nowrap overflow-auto g-3 pb-4" style="min-height: 60vh;">
+  <div class="col-12 col-md-6 col-lg-3 flex-shrink-0" style="min-width: 300px;">
+    <div class="card h-100 shadow">
+      <div class="card-header bg-secondary text-white">
+        <h5>Backlog</h5>
+      </div>
+      <div class="card-body p-2">
+        {{#each listas.backlog}}
+          {{> card}}
+        {{/each}}
+      </div>
+      <div class="card-footer bg-transparent border-0 p-3">
+        {{> formTarea estado="Backlog"}}
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-md-6 col-lg-3 flex-shrink-0" style="min-width: 300px;">
+    <div class="card h-100 shadow">
+      <div class="card-header bg-warning">
+        <h5>Doing</h5>
+      </div>
+      <div class="card-body p-2">
+        {{#each listas.doing}}
+          {{> card}}
+        {{/each}}
+      </div>
+      <div class="card-footer bg-transparent border-0 p-3">
+        {{> formTarea estado="Doing"}}
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-md-6 col-lg-3 flex-shrink-0" style="min-width: 300px;">
+    <div class="card h-100 shadow">
+      <div class="card-header bg-info text-white">
+        <h5>Review</h5>
+      </div>
+      <div class="card-body p-2">
+        {{#each listas.review}}
+          {{> card}}
+        {{/each}}
+      </div>
+      <div class="card-footer bg-transparent border-0 p-3">
+        {{> formTarea estado="Review"}}
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-md-6 col-lg-3 flex-shrink-0" style="min-width: 300px;">
+    <div class="card h-100 shadow">
+      <div class="card-header bg-success text-white">
+        <h5>Done</h5>
+      </div>
+      <div class="card-body p-2">
+        {{#each listas.done}}
+          {{> card}}
+        {{/each}}
+      </div>
+      <div class="card-footer bg-transparent border-0 p-3">
+        {{> formTarea estado="Done"}}
+      </div>
+    </div>
+  </div>
+</div>
+
+<p class="text-center text-muted mt-3">Agrega una tarea en cualquier columna</p>
